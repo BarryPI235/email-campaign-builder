@@ -1,0 +1,33 @@
+{
+  "default": {
+    "subject": "{公司名} — Product & Solution Introduction",
+    "body": "{打招呼}\n\nI'm {Your Name} from {Your Company} — we specialize in {Your Product/Service Description}.\n\n{公司名} caught my attention — {备注}. As a professional in this field, you may find value in what we offer:\n\n- {Key Feature 1}\n- {Key Feature 2}\n- {Key Feature 3}\n- {Key Feature 4}\n\nMany companies are consolidating their sourcing with one reliable partner — simpler logistics, consistent quality, and better margin.\n\nWould a brief 15-minute online demo work for you?\n\nBest regards,\n{Your Name}\n{Your Title}\n{Your Company}\n{Your Phone} (WhatsApp) | {Your Email} | {Your Website}"
+  },
+  "_greeting_rules": {
+    "description": "How to build the greeting for each client. Use real person name if known, otherwise company short name. For non-English markets, prepend local greeting.",
+    "when_name_known": "{local_greeting}\n\nDear {person_name},",
+    "when_name_unknown": "{local_greeting}\n\nDear {company_short} Team,",
+    "by_country": {
+      "Poland": {"greeting": "Dzień dobry,", "note": "Formal, any time of day"},
+      "Germany": {"greeting": "Sehr geehrte Damen und Herren,", "note": "Formal"},
+      "Spain": {"greeting": "Estimado/a {联系人},", "note": "Use Estimado for male, Estimada for female"},
+      "France": {"greeting": "Bonjour,", "note": "Semi-formal"},
+      "Italy": {"greeting": "Gentile {联系人},", "note": "Formal"},
+      "Hungary": {"greeting": "Tisztelt {联系人}!", "note": "Formal, note exclamation mark"},
+      "Czech Republic": {"greeting": "Dobrý den,", "note": "Formal"},
+      "Netherlands": {"greeting": "Beste {联系人},", "note": "Semi-formal"},
+      "Japan": {"greeting": "{会社名} 御中\n{联系人}様", "note": "Very formal, use company name + person name"},
+      "South Korea": {"greeting": "안녕하세요 {联系人}님,", "note": "Standard polite"},
+      "Brazil": {"greeting": "Prezado {联系人},", "note": "Formal"},
+      "Mexico": {"greeting": "Estimado {联系人},", "note": "Formal"},
+      "UAE": {"greeting": "Dear {联系人},", "note": "English is standard"},
+      "Philippines": {"greeting": "Dear {联系人},", "note": "English is standard"},
+      "India": {"greeting": "Dear {联系人},", "note": "English is standard"},
+      "USA": {"greeting": "Dear {联系人},", "note": "English"},
+      "UK": {"greeting": "Dear {联系人},", "note": "English"},
+      "Canada": {"greeting": "Dear {联系人},", "note": "English"},
+      "Hong Kong": {"greeting": "Dear {联系人},", "note": "English is standard in business"},
+      "Singapore": {"greeting": "Dear {联系人},", "note": "English is standard"}
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# Credentials — NEVER commit real credentials
+config.json
+
+# Runtime artifacts
+batch_progress.json
+uploads/
+logs/
+*.pyc
+__pycache__/
+*.log
+
+# Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/

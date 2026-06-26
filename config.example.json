@@ -1,0 +1,23 @@
+{
+  "_comment": "SMTP / IMAP config template. Copy to config.json and fill in your credentials.",
+  "smtp_host": "smtp.your-provider.com",
+  "smtp_port": 465,
+  "smtp_username": "you@yourcompany.com",
+  "smtp_password": "YOUR_APP_PASSWORD_HERE",
+  "smtp_fallback_ips": [],
+  "imap_host": "imap.your-provider.com",
+  "imap_port": 993,
+  "imap_sent_folder": "Sent Messages",
+  "sender_name": "Your Name",
+  "sender_email": "you@yourcompany.com",
+  "company_name": "Your Company Ltd.",
+  "company_website": "https://www.yourcompany.com",
+  "phone": "+86 123 4567 8900",
+  "position": "Sales Manager",
+  "send_interval_seconds": 45,
+  "batch_pause_count": 30,
+  "batch_pause_seconds": 60,
+  "daily_max": 450,
+  "dns_retry_attempts": 3,
+  "dns_retry_delay": 5
+}

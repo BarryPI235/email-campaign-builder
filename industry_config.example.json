@@ -1,0 +1,49 @@
+{
+  "_comment": "Industry keyword configuration. Define your target industries here.",
+  "industries": [
+    {
+      "key": "av_digital_signage",
+      "label": "AV & Digital Signage",
+      "keywords": [
+        "integrator", "AV", "audio visual", "digital signage",
+        "LED display", "pro AV", "video wall", "interactive display",
+        "smart board", "conference room", "collaboration display"
+      ],
+      "subject_pool": [
+        "Smart Display Solutions for {CompanyShortName}",
+        "Upgrade Meeting Rooms at {CompanyShortName}",
+        "Interactive Flat Panels – Quick Question for {CompanyShortName}",
+        "Digital Signage Innovation for {CompanyShortName}",
+        "New Collaboration Tools for {CompanyShortName} Teams",
+        "AV Solutions Tailored for {CompanyShortName}",
+        "Quick Intro – Smart Displays for {CompanyShortName}",
+        "Meeting Room Technology for {CompanyShortName}",
+        "{CompanyShortName} – Better Collaboration with Smart Panels",
+        "Digital Transformation for {CompanyShortName} Meeting Spaces"
+      ],
+      "template_file": "av_ds_template.html"
+    },
+    {
+      "key": "office_furniture",
+      "label": "Office Furniture",
+      "keywords": [
+        "office furniture", "workplace", "desking", "seating",
+        "office chair", "workstation", "cubicle", "open plan",
+        "office interior", "fit-out", "furniture dealer", "contract furniture"
+      ],
+      "subject_pool": [
+        "Smart Meeting Room Tech for {CompanyShortName} Clients",
+        "Integrated Office Solutions for {CompanyShortName}",
+        "Partnering with {CompanyShortName} – Smart Office Displays",
+        "Add Value to Your Office Projects at {CompanyShortName}",
+        "Meeting Room Innovation for {CompanyShortName}",
+        "Quick Intro – Tech Partnership with {CompanyShortName}",
+        "Office Transformation Ideas for {CompanyShortName}",
+        "Smart Displays for {CompanyShortName} Workplace Projects",
+        "Collaboration Tech for {CompanyShortName} Showrooms",
+        "Helping {CompanyShortName} Win More Office Projects"
+      ],
+      "template_file": "furniture_template.html"
+    }
+  ]
+}

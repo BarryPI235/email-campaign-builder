@@ -1,0 +1,88 @@
+MIT License
+
+Copyright (c) 2026 Barry Chen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## IMPORTANT DISCLAIMER — READ BEFORE USE
+
+This software is designed for **legitimate B2B sales outreach** only.
+By using this software, you acknowledge and agree that:
+
+### 1. Legal Compliance Is Your Responsibility
+- You are solely responsible for ensuring your use of this software complies
+  with all applicable laws and regulations in your jurisdiction and the
+  jurisdictions of your recipients, including but not limited to:
+  - **CAN-SPAM Act** (United States)
+  - **GDPR** (European Union / European Economic Area)
+  - **CASL** (Canada)
+  - **PIPL** (Personal Information Protection Law, China)
+  - **PECR** (Privacy and Electronic Communications Regulations, UK)
+  - Any other applicable anti-spam, data protection, or privacy legislation.
+
+### 2. Platform Terms of Service
+- You are responsible for complying with your email service provider's terms
+  of service, acceptable use policies, and sending limits. The authors are not
+  responsible for account suspensions, bans, or other actions taken by your
+  email provider as a result of your use of this software.
+
+### 3. No Warranty
+- This software is provided on an "AS IS" basis, without warranties or
+  conditions of any kind, either express or implied. The entire risk as to the
+  quality and performance of the software is with you.
+
+### 4. Limitation of Liability
+- In no event shall the authors or copyright holders be liable for any claim,
+  damages, or other liability, whether in an action of contract, tort or
+  otherwise, arising from, out of, or in connection with the software or the
+  use or other dealings in the software. This includes, but is not limited to:
+  - Financial losses from failed email campaigns
+  - Reputational damage from spam complaints
+  - Legal penalties resulting from non-compliant use
+  - Data breaches from misconfigured deployments
+  - Account suspensions or service disruptions
+
+### 5. Intended Use
+- This tool is intended for sending personalized, relevant business
+  communications to prospects who have a legitimate potential interest in your
+  products or services. It is NOT intended for:
+  - Unsolicited bulk email (spam)
+  - Phishing or fraudulent communications
+  - Harassment or malicious communications
+  - Any illegal activity
+
+### 6. Data Protection
+- You are responsible for securely storing SMTP credentials, contact lists,
+  and any personal data processed through this software. Never commit
+  `config.json` or contact data files to public version control.
+
+---
+
+## Contact
+
+For licensing questions, permissions, or other inquiries:
+
+**Barry Chen**
+Email: 2471027705@qq.com
+
+---
+
+*Use this tool responsibly. Good outreach builds relationships. Spam destroys them.*
